@@ -1,6 +1,7 @@
 {
   "expo": {
     "name": "my-game",
+    "owner": "sparkplug",
     "slug": "my-game",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -43,6 +44,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "289d775a-dcf2-4940-9913-1a6e1f7bec49"
+      }
     }
   }
 }
